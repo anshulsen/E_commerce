@@ -1,0 +1,12 @@
+c:\Users\senan\Desktop\E_commerce\user-service\src\main\java\com\ecommerce\userservice\controller\UserController.java
+c:\Users\senan\Desktop\E_commerce\user-service\src\main\java\com\ecommerce\userservice\dto\UserRegistrationRequest.java
+c:\Users\senan\Desktop\E_commerce\user-service\src\main\java\com\ecommerce\userservice\dto\UserResponse.java
+c:\Users\senan\Desktop\E_commerce\user-service\src\main\java\com\ecommerce\userservice\entity\User.java
+c:\Users\senan\Desktop\E_commerce\user-service\src\main\java\com\ecommerce\userservice\exception\ApiError.java
+c:\Users\senan\Desktop\E_commerce\user-service\src\main\java\com\ecommerce\userservice\exception\DuplicateResourceException.java
+c:\Users\senan\Desktop\E_commerce\user-service\src\main\java\com\ecommerce\userservice\exception\GlobalExceptionHandler.java
+c:\Users\senan\Desktop\E_commerce\user-service\src\main\java\com\ecommerce\userservice\exception\ResourceNotFoundException.java
+c:\Users\senan\Desktop\E_commerce\user-service\src\main\java\com\ecommerce\userservice\repository\UserRepository.java
+c:\Users\senan\Desktop\E_commerce\user-service\src\main\java\com\ecommerce\userservice\service\impl\UserServiceImpl.java
+c:\Users\senan\Desktop\E_commerce\user-service\src\main\java\com\ecommerce\userservice\service\UserService.java
+c:\Users\senan\Desktop\E_commerce\user-service\src\main\java\com\ecommerce\userservice\UserServiceApplication.java

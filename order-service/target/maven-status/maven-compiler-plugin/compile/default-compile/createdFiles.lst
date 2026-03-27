@@ -1,0 +1,17 @@
+com\ecommerce\orderservice\dto\OrderResponse$OrderResponseBuilder.class
+com\ecommerce\orderservice\controller\OrderController.class
+com\ecommerce\orderservice\exception\GlobalExceptionHandler.class
+com\ecommerce\orderservice\dto\OrderResponse.class
+com\ecommerce\orderservice\config\WebClientConfig.class
+com\ecommerce\orderservice\dto\UserResponse.class
+com\ecommerce\orderservice\repository\OrderRepository.class
+com\ecommerce\orderservice\service\impl\OrderServiceImpl.class
+com\ecommerce\orderservice\exception\InvalidRequestException.class
+com\ecommerce\orderservice\entity\Order$OrderBuilder.class
+com\ecommerce\orderservice\exception\ApiError$ApiErrorBuilder.class
+com\ecommerce\orderservice\exception\ResourceNotFoundException.class
+com\ecommerce\orderservice\entity\Order.class
+com\ecommerce\orderservice\OrderServiceApplication.class
+com\ecommerce\orderservice\service\OrderService.class
+com\ecommerce\orderservice\exception\ApiError.class
+com\ecommerce\orderservice\dto\OrderCreateRequest.class
